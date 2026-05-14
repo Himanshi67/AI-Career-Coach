@@ -176,7 +176,7 @@ GEMINI_API_KEY=
 ## 👨‍💻 Author
 
 **Himanshi**  
-B.Tech Student | Flutter & AI Enthusiast | Entrepreneur  
+B.Tech Student | Data & AI Engineer
 [LinkedIn](https://www.linkedin.com) • [GitHub](https://github.com)
 
 ---
